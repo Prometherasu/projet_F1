@@ -1,0 +1,133 @@
+REGULATION
+
+Quelle est la masse minimale de la voiture ?
+
+What is the minimum weight of the car ?
+
+Où doit se situer l’ouverture du cockpit ?
+
+En combien de temps le pilote doit-il pouvoir sortir de la voiture ?
+
+Quelles sont les règles d’utilisation du DRS ?
+
+Quelle est la procédure pendant une Safety Car ?
+
+Qu’est-ce qu’une unsafe release ?
+
+Quelles pénalités peuvent être appliquées en cas d’unsafe release ?
+
+Les ravitaillements en carburant sont-ils autorisés pendant la course ?
+
+Quelles sont les règles du parc fermé ?
+
+Que se passe-t-il si une voiture est sous le poids minimum ?
+
+
+DRIVER STANDING
+What are the current driver standings?
+
+Show me the driver standings.
+
+Who leads the drivers’ championship?
+
+Who is first in the drivers’ standings?
+
+What is the current F1 drivers’ championship ranking?
+
+Classement pilotes
+
+Quel est le classement pilotes ?
+
+Qui est en tête du championnat pilotes ?
+
+Montre-moi le classement des pilotes.
+
+Quels sont les 5 premiers pilotes du championnat ?
+
+NEXT RACE
+quand est ce qu'est la prochaine course ?
+
+
+QUESTION A PLUSIEUR ETAPE
+Who leads the drivers’ championship and when is the next race?
+
+What is the minimum weight of the car and who leads the drivers’ championship?
+
+When is the next race and what is the minimum weight of a Formula 1 car under the 2026 regulations?
+
+What are the current driver standings and what does the regulation say about the cockpit opening?
+
+Who leads the championship after round 3 of 2025 and when is the next race?
+
+Explain the unsafe release rule and tell me who leads the drivers’ standings.
+
+Qui est en tête du championnat pilotes et quelle est la prochaine course ?
+
+Quelle est la masse minimale de la voiture et qui mène le championnat pilotes ?
+
+Quelle est la prochaine course et que dit le règlement sur l’ouverture du cockpit ?
+
+Donne-moi le classement pilotes après le 3e GP de 2025 et la date de la prochaine course.
+
+Explique la règle de l’unsafe release et donne-moi le leader actuel du championnat pilotes.
+
+Que dit le règlement sur la sortie du cockpit et quelle est la prochaine manche du championnat ?
+
+
+
+
+Who leads the drivers’ championship, when is the next race, and what is the minimum weight of the car?
+
+Qui mène le championnat pilotes, quelle est la prochaine course, et que dit le règlement sur le cockpit ?
+
+What are the current driver standings and what does the regulation say about how quickly the driver must exit the car?
+
+Quel est le classement pilotes actuel et combien de temps le pilote doit-il mettre pour sortir de la voiture selon le règlement ?
+
+
+
+
+RESUMER
+
+Résume la saison 2025.
+
+Fais un résumé détaillé de la saison 2025.
+
+Fais un résumé analytique de la saison 2025.
+
+Donne-moi un résumé court de la saison 2025.
+
+Résume la saison 2025 de Ferrari.
+
+Fais un résumé analytique de la saison 2025 de McLaren.
+
+Résume la saison 2025 de Norris.
+
+Summarize the 2025 season.
+
+Give me an analytical summary of the 2025 F1 season.
+
+Summarize the 2025 season focusing on Ferrari.
+
+
+Résume le GP du Japon 2025.
+
+Fais un résumé détaillé du GP de Chine 2025.
+
+Fais un résumé analytique du GP de Monaco 2024.
+
+Donne-moi un résumé court du GP d’Australie 2025.
+
+Résume le GP du Japon 2025 pour Ferrari.
+
+Résume le GP de Chine 2025 pour Norris.
+
+Summarize the Chinese Grand Prix 2025.
+
+Give me a short summary of the Monaco Grand Prix 2024.
+
+Give me an analytical summary of the Japanese Grand Prix 2025 focused on McLaren.
+
+
+Summarize the 2025 Chinese Grand Prix and the driver standings for the 2026 Chinese Grand Prix?
+

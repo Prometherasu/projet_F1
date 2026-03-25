@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+requests
+beautifulsoup4
+pymupdf
+chromadb
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+openai
+tiktokenc

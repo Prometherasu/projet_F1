@@ -1,0 +1,1 @@
+REGULATIONS_PAGE_URL = "https://www.fia.com/regulation/category/110"
