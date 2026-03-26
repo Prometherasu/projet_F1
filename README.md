@@ -9,6 +9,13 @@ L’application combine :
 
 ---
 
+## Liens utiles
+
+- **Dépôt GitHub du projet** : [projet_F1](https://github.com/Prometherasu/projet_F1)
+- **Dossier Google Drive (video)** : [Accéder au dossier Drive](https://drive.google.com/drive/folders/1LRy6y9vFe8CtvC5bwBYhysMfFWDuvWNU?usp=sharing)
+
+---
+
 ## Lancement du projet
 
 ### 1. Activer l’environnement virtuel
